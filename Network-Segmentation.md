@@ -12,4 +12,6 @@
 [network segment reading](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
 
 - network segmentation is the separtation of devices on a network
-- 
+- when a firewall fails, the network being seperated into segments can prevent large breaches
+- handshakes take place on the screened subnet. the screened subnet exposes externally facing systems.
+- traditional physical security is when hardware has their own network zone, like a camera, so that devices used in important organizations can't cause a breach.
