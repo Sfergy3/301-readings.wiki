@@ -10,3 +10,6 @@
 - allow VMs: all traffic is hidden from the VM unless it's from another VM.
 - allow all: VM can see all traffic.
 - port forwarding intercepts and redirects traffic meant for one IP address or port and send it to a different port or IP address.
+
+## things I wnat to know more about
+- if youre not on bridged can your physical location be tracked by a VM? assuming that your physical location could be tracked while on bridged or even tracked at all.
