@@ -1,6 +1,6 @@
 # VPN Tunnels
 
-##VPN Notes from the reading
+## VPN Notes from the reading
 [VPN tunnel reading](https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn)
 
 - a site to site VPN is a connection between multiple networks.
